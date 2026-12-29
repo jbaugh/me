@@ -1,135 +1,83 @@
 # Jarrett Baugh
-I love to solve problems and learn new things. I enjoy learning new programming languages and challenging myself. I'm especially interested in fault tolerance and high scalability architecture.
 
-### Technical Skills
-**Languages:** Ruby, Elixir, Go, Javascript/Typescript, Python
+Staff software engineer who loves solving problems and learning new things, with a particular interest in fault-tolerant, highly scalable architecture.
 
-**Web:** Rails, Phoenix, Node.js
+## Technical Skills
 
-**Datastores:** PostgreSQL, MySQL, Dynamodb, Redis, ETS
+- **Languages:** Ruby, Elixir, Go, JavaScript/TypeScript, Python
+- **Web:** Rails, Phoenix, Node.js, NestJS
+- **Datastores:** PostgreSQL, MySQL, DynamoDB, Redis, ETS
+- **AWS:** EC2, ECS (Fargate), Lambda, Kinesis, SQS
 
+## Professional Experience
 
-### Professional Experience
-#### ModeMobile, Staff Software Engineer
-###### September 2019 - present
-- Primarily Ruby on Rails with Node.js applications (mostly NestJS)
-- Reduced costs by optimizing database queries, code and architecture
-- Built robust, scalable systems using AWS (EC2, ECS(Fargate), Kinesis, Lambdas, SQS, Dynamodb)
-- Increased API performance and reliability
-- Led backend team to more efficient workflow, code quality improvements, better team cohesions
-- **Project:** Ad mediation API
-  - Scalable, simple and fast NestJS application deployed on EC2 with autoscaling
-  - Served ads based on user data (demographics, ad limits, placement)
-- **Project:** Charge screen
-  - Allowed users to earn points while charging their phone
-  - Built a solution that scales with our user growth
-  - Built security into the solution to prevent fraud
-  - Uses redis heavily to keep it fast and efficient
-- **Project:** Influencer experience improvement
-  - Architected a solution to improve system performance while also improving the experience for power users
-  - Worked without issue since implementation
-- **Project:** Performance improvements
-  - Re-architected code so that we could remove unnecessary database locks
-  - Improved third party integrations to eliminate unnecessary database updates (autovacuums became a problem)
-  - Improved transaction code so that user updates were quicker
-  - Added caching using redis
-  - Improved database queries (examples: adding indexes, reworking queries based on performance tests, changing database schema to better fit our use case)
-- **Project:** Revenue reporting tool
-  - Integrated with advertising partners to collect revenue data in one place
-  - Built a fault-tolerant application to better handle third party API failures
-  - Worked with product team to integrate into AWS QuickSight for better data exploration
+### Staff Software Engineer, ModeMobile
 
-#### Caremessage, Software Engineer
-###### March 2017 - September 2019
-- Wrote scalale code
-  - Processed and worked with millions of records
-  - Use background processing to interact with 3rd party APIs and process data
-  - Flexible API could join several tables, and response must be kept low
-- Secure code
-  - HIPAA compliance to protect privacy of patients
-  - Use of brakeman and other audits to maintain security
-- Reliable code
-  - Medical offices depend on this application so reliability was a priority
-- Worked on upgrading Rails 4 to Rails 5
-- Maintained different public API versions
-- Worked with Twilio to send text/voice messages, process responses
-- **Project:** Appointments
-  - Worked with existing feature foundation to extend and improve usability
-  - Improved performance by reworking queries, caching appropriately
-  - Balanced product requirements with engineering requirements
-  - Delivered features on time while slowly reducing technical debt
-- **Project:** File center
-  - Improved usability by reducing some possibility of user errors by properly handling
-duplicate data, invalid data, etc.
-  - Improved performance by using business rules to catch validation issues before heavy processing
+*September 2019 – Present*
 
-#### Leaseful, Lead Software Developer
-###### April 2016 - December 2018
-- Python (Django) application converted to Ruby on Rails
-- Test Driven with emphasis on maintainability
+- Build robust, scalable systems on AWS, primarily with Ruby on Rails and Node.js (mostly NestJS)
+- Considerably reduced infrastructure costs by right-sizing resources, eliminating waste, and improving infrastructure efficiency
+- Use AI to work more efficiently and deliver faster while maintaining quality
+- Led the backend team to a more efficient workflow, better code quality, and stronger team cohesion
+- **Performance improvements:** Increased API performance and reliability by removing unnecessary database locks, optimizing queries, indexes, and schemas, adding Redis caching, and cutting redundant writes from third-party integrations
+- **Ad mediation API:** Built a fast, autoscaling NestJS application that serves ads based on demographics, ad limits, and placement
+- **Charge screen:** Built a feature that lets users earn points while charging their phone, using Redis for speed and built-in security to prevent fraud
+- **Influencer experience:** Architected a solution that improved both system performance and the experience for power users
+- **Revenue reporting:** Built a fault-tolerant application that collects advertising partner revenue in one place, integrated with AWS QuickSight for data exploration
+
+### Software Engineer, Caremessage
+
+*March 2017 – September 2019*
+
+- Wrote scalable, reliable code that processed millions of records for medical offices, using background jobs for data processing and third-party APIs
+- Protected patient privacy through HIPAA compliance, Brakeman, and other security audits
+- Integrated with Twilio to send text and voice messages and process responses
+- Maintained multiple public API versions and worked on the Rails 4 to Rails 5 upgrade
+- **Appointments:** Extended the feature and improved performance through query rework and caching, delivering on time while reducing technical debt
+- **File center:** Reduced user errors by handling duplicate and invalid data, and improved performance by catching validation issues before heavy processing
+
+### Lead Software Developer, Leaseful
+
+*April 2016 – December 2018*
+
+- Converted a Python (Django) application to Ruby on Rails, test-driven with an emphasis on maintainability
 - Reduced page load time from ~3 seconds to ~200ms
-- Integrated with Braintree (merchant accounts)
+- Integrated with Braintree merchant accounts
 
-#### BiggerPockets, Software Developer
-###### October 2013 - March 2017
-- Rails 3 converted to Rails 4 
-- Wrote scalable, secure and reliable code to handle the rapid traffic growth
-- Worked closely with billing system using Stripe
-- 'Owned' many large projects which were core features of the site
-- **Project:** Calculators
-  - Created calculator tool to help customers make investment decisions
-  - Used TDD to ensure accuracy and reduce unnecessary complexity
-- **Project:** Hard Money Lender System
-  - Built a self-serve subscription system for customers
-  - Reduced overhead and increased revenue
-- **Project:** Book Order System
-  - Built a system for managing book orders throughout the order's life cycle: purchasing, fulfillment and shipping
-  - Improved productivity of team while reducing human errors
+### Software Developer, BiggerPockets
 
-#### Sleepy Giant, Software Developer
-###### January 2012 - October 2013
-- Rails 3 and Rails 4
-- Worked closely with clients (game development studios) to build web sites, billing integrations, game authentication servers and more
-- Integrated with many billing and game APIs to handle the international market
-- Architected several new projects with consideration of expected traffic, reliability needs, client goals and development time
-- **Project:** Animal Jam
-  - Maintained and extended existing site
-  - Developed and executed the localization process
-  - Integrated with several payment processors to allow customers many ways to pay
-  - Provided a robust, reliable and performant API for game servers to interact with
-- **Project:** ESO
-  - Wrote a fast game authentication server to handle consistent and burst traffic
-  - Oversaw routine security and performance audits
-  - Architected the application into scalable services with fault tolerance in mind
-  
-#### RealPractice, Software Developer
-###### July 2010 - January 2012
-- Helped build new platform in Ruby on Rails
-- Built automated testing framework using Java and Selenium
-- Maintained existing PHP applications (CakePHP / SilverStripe)
-- **Project:** Client Workflow System
-  - Scheduling system for managing recurring or one time events
-  - Email parsing using (basic) natural language processing
-  - Integrated with their phones and could connect calls from leads to clients
-  - Fault tolerant design
-- **Project:** Website Builder
-  - Drag and drop design (using some jQuery UI but also custom plugins)
-  - Site was made up of components which allowed very rich designs
-  - Satisfied ease of use requirements while allowing custom building by internal admins
+*October 2013 – March 2017*
 
-#### Side Projects
-##### Fundraising Site
-- Written in Elixir with Phoenix
-- Supports local schools with fundraising challenges
-- Team, member and event management including donation goals and rewards
-- Inspired by a family member's struggle to find good, affordable software to meet their needs
+- Wrote scalable, secure, and reliable Rails code to handle rapid traffic growth
+- Owned many large projects that were core features of the site
+- Worked closely with the Stripe billing system
+- **Calculators:** Created a tool to help customers make investment decisions, using TDD to ensure accuracy
+- **Hard money lender system:** Built a self-serve subscription system that reduced overhead and increased revenue
+- **Book order system:** Built a system to manage purchasing, fulfillment, and shipping, improving team productivity and reducing human error
 
-##### Online Game Server
-- Written in Go
-- Networked server (using sockerts) supporting clients playing an online game
-- Uses channels for event based architecture
-- Fully featured game including combat, leveling, spells, items and more.
+### Software Developer, Sleepy Giant
 
-### Education
-###### University of California, Irvine
-###### BSc in Computer Science
+*January 2012 – October 2013*
+
+- Worked closely with game studios to build websites, billing integrations, and game authentication servers in Rails
+- Architected new projects around expected traffic, reliability needs, client goals, and development time
+- **Animal Jam:** Developed and executed the localization process, integrated several payment processors, and provided a reliable, performant API for game servers
+- **ESO:** Wrote a fast authentication server to handle consistent and burst traffic, architected fault-tolerant services, and oversaw routine security and performance audits
+
+### Software Developer, RealPractice
+
+*July 2010 – January 2012*
+
+- Helped build a new platform in Ruby on Rails and maintained existing PHP applications (CakePHP, SilverStripe)
+- Built an automated testing framework using Java and Selenium
+- **Client workflow system:** Built fault-tolerant event scheduling with email parsing and phone integration to connect leads to clients
+- **Website builder:** Built a component-based, drag-and-drop site builder for internal admins
+
+## Side Projects
+
+- **Fundraising site (Elixir, Phoenix):** Supports local schools with fundraising challenges, including team, member, and event management, donation goals, and rewards
+- **Online game server (Go):** Socket-based server with a channel-driven event architecture, supporting combat, leveling, spells, and items
+
+## Education
+
+**BSc in Computer Science**, University of California, Irvine
